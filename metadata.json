@@ -1,0 +1,6 @@
+{
+  "name": "Gym Plan AI & Weight Tracker",
+  "description": "Upload gym machine photos to generate AI weekly workout and diet plans, and monitor daily weight and eating habits.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
